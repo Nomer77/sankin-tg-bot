@@ -1,0 +1,24 @@
+[project]
+name = "sankin-tg-bot"
+version = "0.1.0"
+description = "Rock-paper-scissors Telegram bot with a play-money betting system"
+authors = [
+    {name = "nomer77",email = "golyshev.nomer@gmail.com"}
+]
+requires-python = ">=3.12"
+dependencies = [
+    "aiogram (>=3.13,<4.0)",
+    "sqlalchemy[asyncio] (>=2.0,<3.0)",
+    "greenlet (>=3.0)",
+    "aiosqlite (>=0.20,<0.21)",
+    "pydantic-settings (>=2.5,<3.0)",
+]
+
+
+[tool.poetry]
+packages = [{include = "bot", from = "src"}]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
